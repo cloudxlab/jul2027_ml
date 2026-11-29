@@ -1,0 +1,5 @@
+20-30, 0,  1L
+20-30, 0 and lt 10000,  3L
+30-40, 10000-300000,  10L
+
+for age above 40, the details are in file cmm1.txt.
