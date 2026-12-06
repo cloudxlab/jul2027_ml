@@ -1,0 +1,5 @@
+Personal unsecured products, in ascending tier order:
+Classic: assessed income >= 25000; score >= 650; product cap 100000; minimum usable limit 10000.
+Gold: assessed income >= 50000; score >= 700; cap 300000; minimum usable limit 25000.
+Platinum: assessed income >= 100000; score >= 750; cap 800000; minimum usable limit 50000.
+If calculated limit is below the product minimum, that product is unavailable. See 05 for limit calculation and 15 for amendments.

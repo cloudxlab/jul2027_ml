@@ -1,0 +1,4 @@
+ACME CREDIT SERVICES — Policy index
+All amounts are INR. All income and debt figures are monthly unless specified. Evaluation date for this test corpus is 1 December 2026. These are fictional policies.
+For personal applications use 01–07, 10, 14 and 15. For corporate applications use 08, 14 and 15. For secured applications use 09, 14 and 15. Fees and rewards are in 11 and 12. Existing card limit changes use 13 and 15.
+Policy 15 overrides conflicting provisions in other documents. Specific exceptions in 10 override only the explicitly named rules. Eligibility does not imply final approval; report conditional eligibility when verification is pending. Missing information is not zero. Never infer applicant attributes. Do not request account numbers or identity document numbers in chat.
